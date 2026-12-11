@@ -1,0 +1,8 @@
+{
+    "dataPath": "/absolute/path/to/your/FoundryVTT/Data",
+    "fvtt": {
+        "11": "path/to/foundryvtt-11/folder",
+        "12": "path/to/foundryvtt-12/folder",
+        "13": "path/to/foundryvtt-13/folder"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "compilerOptions": {
+        "target": "es2024",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "lib": [
+            "ES2024",
+            "ESNext.Array",
+            "ESNext.AsyncIterable",
+            "ESNext.Collection",
+            "ESNext.Intl",
+            "ESNext.Iterator",
+            "ESNext.Promise",
+            "DOM",
+            "DOM.Iterable",
+            "DOM.AsyncIterable"
+        ],
+        "noEmit": true,
+        "strict": true,
+        "noFallthroughCasesInSwitch": true,
+        "skipLibCheck": true,
+        "noImplicitOverride": true,
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "allowImportingTsExtensions": true,
+        "forceConsistentCasingInFileNames": true,
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "allowUnusedLabels": false,
+        "allowUmdGlobalAccess": true,
+        "resolveJsonModule": true,
+        "useDefineForClassFields": true,
+        "noErrorTruncation": true,
+        "paths": {
+            "@static/*": ["./static/*"],
+            "@common/*": ["./node_modules/@dfreds/foundry-types/common/*"],
+            "@client/*": ["./node_modules/@dfreds/foundry-types/client/*"]
+        },
+        "types": ["node", "vite/client"]
+    },
+    "include": [
+        "./src/**/*",
+        "./types/libWrapper/index.d.ts",
+        "./vite.config.ts"
+    ],
+    "watchOptions": {
+        "fallbackPolling": "dynamicpriority",
+        "excludeDirectories": ["dist", "packs", "static"]
+    }
+}
